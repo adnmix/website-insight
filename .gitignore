@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+app.log
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+data/instance/
+database_backup*/
+
+# Customer Data & Sensitive Information
+*customer*.txt
+*customer*.csv
+paying_customer_emails.txt
+companies_export.csv
+last_*_logins*.txt
+*_logins_*.txt
+
+# Exports & Reports
+*_export.csv
+*_report.txt
+stripe_analysis_result.json
+response.json
+new_scraper_data.json
+test_new_actor_results*.json
+
+# Test files
+test_*.py
+*_test.py
+test_*.ps1
+
+# Temporary files
+*.tmp
+*.temp
+
+# AWS & Deployment
+AWSCLIV2.msi
+user-data.sh
+
+# Backup files
+*.sql
+backup_*.json
+
+# Scripts output
+items.json
+format
